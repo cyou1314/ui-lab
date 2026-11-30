@@ -1,7 +1,7 @@
 # 多人协作状态（Collaborative Presence）
 
 - 段位：第 9 段 状态与边角（多人协作 · 在线 Presence 与正在输入）
-- 状态：待试（trial）
+- 状态：已采纳（adopted）
 - 一句话结论：协作感是一层活的在场信号——光标有弹簧有性格、打字是真字逐个落进文档、在场的人住在一条没有边框、轮廓由绕边光束画出来的胶囊里、每颗头像坐在自己的光池里、光环会说话、浮层用液态玻璃；谁在、谁在看哪、谁的手正在动，全靠动效本身传达，不靠一排叠在一起的静态头像和素色横幅装样子。
 - 效果图：[assets/collaborative-presence-v8.png](../assets/collaborative-presence-v8.png)（v8 为减法版成品实拍：无边框胶囊、光束在边缘、胶囊内无名字行、光带已撤、头像与光环干净排布；旧图 collaborative-presence.png／-v2.png／-v3.png／-v4.png／-v6.png／-v7.png 保留）
 - 拆解数值：
